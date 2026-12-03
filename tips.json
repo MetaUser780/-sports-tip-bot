@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-02T10:15:52.016Z",
+  "updatedAt": "2026-12-03T14:35:51.638Z",
   "stats": {
-    "won": 136,
-    "lost": 83,
-    "push": 9,
-    "pending": 327,
-    "winRate": 62.1,
-    "totalTips": 555
+    "won": 159,
+    "lost": 91,
+    "push": 12,
+    "pending": 306,
+    "winRate": 63.6,
+    "totalTips": 568
   },
   "tips": [
     {
@@ -9286,10 +9286,10 @@
       "pick": "Chelsea",
       "odds": -181,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.251Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_epl:4bd9a6fe4abb6774b3e8700b3dbe8d00:h2h",
@@ -9305,10 +9305,10 @@
       "pick": "Nottingham Forest",
       "odds": -107,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "PUSH",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.251Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_epl:10abd18165c999264777913e42c9f96c:h2h",
@@ -9324,10 +9324,10 @@
       "pick": "Manchester City",
       "odds": -165,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.251Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_epl:9629fcc970336d106d144eaa25cec853:h2h",
@@ -9343,10 +9343,10 @@
       "pick": "Liverpool",
       "odds": -350,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.251Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_epl:5f5235df01a384e23ff224101ff175e1:h2h",
@@ -9362,10 +9362,10 @@
       "pick": "Arsenal",
       "odds": -110,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "PUSH",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.251Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_epl:2198fb9aab762e9e1c8c6af4113a1d31:h2h",
@@ -9381,10 +9381,10 @@
       "pick": "Aston Villa",
       "odds": -106,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.251Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_epl:28546d4aefd5efb320c2d2ceee11b66d:h2h",
@@ -9400,10 +9400,10 @@
       "pick": "Bournemouth",
       "odds": 115,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "PUSH",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.251Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_epl:0c405290d0f977236962e55ba90c2c04:h2h",
@@ -9419,10 +9419,10 @@
       "pick": "Newcastle United",
       "odds": 130,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.251Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_epl:0c1ccc010b185ada698661a21316696c:h2h",
@@ -9590,10 +9590,10 @@
       "pick": "Philadelphia Union",
       "odds": 135,
       "bookmaker": "BetMGM",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.285Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_usa_mls:3774e9d166bf244dff3b36a77d128780:h2h",
@@ -9609,10 +9609,10 @@
       "pick": "Los Angeles FC",
       "odds": 150,
       "bookmaker": "BetMGM",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.285Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_usa_mls:a6702828a0bbc145fc7bbe318f0896a5:h2h",
@@ -9628,10 +9628,10 @@
       "pick": "San Jose Earthquakes",
       "odds": 105,
       "bookmaker": "BetMGM",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.285Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "basketball_nba:968478b41b6e76e76d67c222a52b2506:h2h",
@@ -9895,10 +9895,10 @@
       "line": 1.5,
       "odds": -650,
       "bookmaker": "William Hill",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.889Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_epl:9629fcc970336d106d144eaa25cec853:double_chance",
@@ -9915,10 +9915,10 @@
       "line": "home_or_draw",
       "odds": -1200,
       "bookmaker": "William Hill",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.889Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_epl:88d35821624d281c227d9e8d6aa4e2b8:totals",
@@ -10055,10 +10055,10 @@
       "line": 1.5,
       "odds": -800,
       "bookmaker": "William Hill",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.889Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_epl:836ad618789e171f7357649ce8e62b49:double_chance",
@@ -10075,10 +10075,10 @@
       "line": "home_or_draw",
       "odds": -550,
       "bookmaker": "William Hill",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.889Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_epl:c1b32a69a95876364c09e6c6fbae8a18:totals",
@@ -10135,10 +10135,10 @@
       "line": 1.5,
       "odds": -650,
       "bookmaker": "William Hill",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.890Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_epl:10abd18165c999264777913e42c9f96c:double_chance",
@@ -10155,10 +10155,10 @@
       "line": "home_or_draw",
       "odds": -550,
       "bookmaker": "William Hill",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.890Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_epl:0c1ccc010b185ada698661a21316696c:totals",
@@ -10215,10 +10215,10 @@
       "line": 1.5,
       "odds": -408,
       "bookmaker": "1xBet",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.890Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_epl:5f5235df01a384e23ff224101ff175e1:double_chance",
@@ -10235,10 +10235,10 @@
       "line": "away_or_draw",
       "odds": -469,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.890Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_epl:0914c4bf6d6a0d17ddd946b34b4e8912:totals",
@@ -10295,10 +10295,10 @@
       "line": 1.5,
       "odds": -484,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:41.041Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_usa_mls:4e268555616b85f94cede3ec3c3f855c:double_chance",
@@ -10315,10 +10315,10 @@
       "line": "home_or_away",
       "odds": -315,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:41.041Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_usa_mls:3774e9d166bf244dff3b36a77d128780:totals",
@@ -10335,10 +10335,10 @@
       "line": 1.5,
       "odds": -533,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:41.041Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_usa_mls:3774e9d166bf244dff3b36a77d128780:double_chance",
@@ -10355,10 +10355,10 @@
       "line": "home_or_away",
       "odds": -327,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:41.041Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "soccer_epl:b8725d38e30dcd0b3f19e689a65387d9:h2h",
@@ -10450,10 +10450,10 @@
       "pick": "Denver Nuggets",
       "odds": -235,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.411Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "basketball_nba:3b94066b7b4f0aebb4edf86db90eedfe:h2h",
@@ -10469,10 +10469,10 @@
       "pick": "Detroit Pistons",
       "odds": -275,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.411Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "basketball_nba:5facc89070f97fbf6de9a946d1560265:h2h",
@@ -10488,10 +10488,10 @@
       "pick": "Boston Celtics",
       "odds": -590,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.411Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "basketball_nba:d89cd439ff435e1db83d44923cf86a8b:h2h",
@@ -10507,10 +10507,10 @@
       "pick": "Atlanta Hawks",
       "odds": -230,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.411Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "basketball_nba:08eea00093454e2dd82966653810392e:h2h",
@@ -10526,10 +10526,10 @@
       "pick": "Oklahoma City Thunder",
       "odds": -590,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.411Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "basketball_nba:f329f72e7960849140f1eff6f520faec:h2h",
@@ -10545,10 +10545,10 @@
       "pick": "Dallas Mavericks",
       "odds": -116,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.411Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "basketball_nba:f2b7cc0c36071ee24feaa580d5eb84d5:h2h",
@@ -10564,10 +10564,10 @@
       "pick": "Los Angeles Lakers",
       "odds": -405,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.411Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "basketball_nba:4e780cd917acc3de4a557ee4e415de25:h2h",
@@ -10583,10 +10583,10 @@
       "pick": "New York Knicks",
       "odds": -320,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.411Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "basketball_nba:f25c768a00d5a173b1e5e22a7176427c:h2h",
@@ -10602,10 +10602,10 @@
       "pick": "San Antonio Spurs",
       "odds": -650,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.411Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "basketball_nba:be2d10da3652e53c2cbb8a42c29a9e3e:h2h",
@@ -10621,10 +10621,10 @@
       "pick": "Phoenix Suns",
       "odds": -450,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.411Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "basketball_nba:5766d2e354a9bec31d848846edcf899e:h2h",
@@ -10640,10 +10640,10 @@
       "pick": "Minnesota Timberwolves",
       "odds": -200,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.411Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-03T14:35:50.892Z"
     },
     {
       "id": "americanfootball_nfl:c94419ba8fb818fc36a5b21b526aab75:h2h",
@@ -10872,7 +10872,260 @@
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.495Z",
       "resolvedAt": null
+    },
+    {
+      "id": "soccer_usa_mls:2ab570f5cffd0f72dfec0d95be772513:h2h",
+      "type": "single",
+      "sport": "MLS",
+      "sportKey": "soccer_usa_mls",
+      "eventId": "2ab570f5cffd0f72dfec0d95be772513",
+      "game": "Columbus Crew SC @ New England Revolution",
+      "homeTeam": "New England Revolution",
+      "awayTeam": "Columbus Crew SC",
+      "commenceTime": "2026-12-06T00:30:00Z",
+      "market": "h2h",
+      "pick": "New England Revolution",
+      "odds": 135,
+      "bookmaker": "MyBookie.ag",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-03T14:35:50.954Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "soccer_usa_mls:95622484947c0af81949b13e0eef6326:h2h",
+      "type": "single",
+      "sport": "MLS",
+      "sportKey": "soccer_usa_mls",
+      "eventId": "95622484947c0af81949b13e0eef6326",
+      "game": "St. Louis City SC @ FC Dallas",
+      "homeTeam": "FC Dallas",
+      "awayTeam": "St. Louis City SC",
+      "commenceTime": "2026-12-06T20:30:00Z",
+      "market": "h2h",
+      "pick": "FC Dallas",
+      "odds": 109,
+      "bookmaker": "MyBookie.ag",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-03T14:35:50.954Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "soccer_usa_mls:347e24149335b30b21e64e3e81d3a23e:h2h",
+      "type": "single",
+      "sport": "MLS",
+      "sportKey": "soccer_usa_mls",
+      "eventId": "347e24149335b30b21e64e3e81d3a23e",
+      "game": "San Jose Earthquakes @ Vancouver Whitecaps FC",
+      "homeTeam": "Vancouver Whitecaps FC",
+      "awayTeam": "San Jose Earthquakes",
+      "commenceTime": "2026-12-06T23:30:00Z",
+      "market": "h2h",
+      "pick": "Vancouver Whitecaps FC",
+      "odds": -255,
+      "bookmaker": "MyBookie.ag",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-03T14:35:50.954Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "basketball_nba:8710b631f69438db26a552b01d05929e:h2h",
+      "type": "single",
+      "sport": "NBA",
+      "sportKey": "basketball_nba",
+      "eventId": "8710b631f69438db26a552b01d05929e",
+      "game": "Washington Wizards @ Miami Heat",
+      "homeTeam": "Miami Heat",
+      "awayTeam": "Washington Wizards",
+      "commenceTime": "2026-12-04T00:40:00Z",
+      "market": "h2h",
+      "pick": "Miami Heat",
+      "odds": -450,
+      "bookmaker": "FanDuel",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-03T14:35:50.990Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "basketball_nba:3501807d08043d51846c1b0560635af4:h2h",
+      "type": "single",
+      "sport": "NBA",
+      "sportKey": "basketball_nba",
+      "eventId": "3501807d08043d51846c1b0560635af4",
+      "game": "Cleveland Cavaliers @ Chicago Bulls",
+      "homeTeam": "Chicago Bulls",
+      "awayTeam": "Cleveland Cavaliers",
+      "commenceTime": "2026-12-04T01:10:00Z",
+      "market": "h2h",
+      "pick": "Cleveland Cavaliers",
+      "odds": -162,
+      "bookmaker": "FanDuel",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-03T14:35:50.990Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "basketball_nba:c2d0bca6e7481862bbe33b6af92850ed:h2h",
+      "type": "single",
+      "sport": "NBA",
+      "sportKey": "basketball_nba",
+      "eventId": "c2d0bca6e7481862bbe33b6af92850ed",
+      "game": "Utah Jazz @ Portland Trail Blazers",
+      "homeTeam": "Portland Trail Blazers",
+      "awayTeam": "Utah Jazz",
+      "commenceTime": "2026-12-04T03:10:00Z",
+      "market": "h2h",
+      "pick": "Portland Trail Blazers",
+      "odds": -405,
+      "bookmaker": "FanDuel",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-03T14:35:50.990Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "americanfootball_nfl:0db4646c964ecdff19957373fe707546:h2h",
+      "type": "single",
+      "sport": "NFL",
+      "sportKey": "americanfootball_nfl",
+      "eventId": "0db4646c964ecdff19957373fe707546",
+      "game": "Dallas Cowboys @ Seattle Seahawks",
+      "homeTeam": "Seattle Seahawks",
+      "awayTeam": "Dallas Cowboys",
+      "commenceTime": "2026-12-08T01:15:00Z",
+      "market": "h2h",
+      "pick": "Seattle Seahawks",
+      "odds": -290,
+      "bookmaker": "DraftKings",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-03T14:35:51.072Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "soccer_epl:e6ead961d2200d2a81bb31c2e3e4b09b:totals",
+      "type": "single",
+      "sport": "EPL",
+      "sportKey": "soccer_epl",
+      "eventId": "e6ead961d2200d2a81bb31c2e3e4b09b",
+      "game": "Sunderland @ Newcastle United",
+      "homeTeam": "Newcastle United",
+      "awayTeam": "Sunderland",
+      "commenceTime": "2026-12-06T14:00:00Z",
+      "market": "totals",
+      "pick": "Over 1.5 Gòl",
+      "line": 1.5,
+      "odds": -362,
+      "bookmaker": "Pinnacle",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-03T14:35:51.466Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "soccer_epl:e6ead961d2200d2a81bb31c2e3e4b09b:double_chance",
+      "type": "single",
+      "sport": "EPL",
+      "sportKey": "soccer_epl",
+      "eventId": "e6ead961d2200d2a81bb31c2e3e4b09b",
+      "game": "Sunderland @ Newcastle United",
+      "homeTeam": "Newcastle United",
+      "awayTeam": "Sunderland",
+      "commenceTime": "2026-12-06T14:00:00Z",
+      "market": "double_chance",
+      "pick": "Doub Chans: Newcastle United or Draw",
+      "line": "home_or_draw",
+      "odds": -475,
+      "bookmaker": "Pinnacle",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-03T14:35:51.466Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "soccer_usa_mls:347e24149335b30b21e64e3e81d3a23e:totals",
+      "type": "single",
+      "sport": "MLS",
+      "sportKey": "soccer_usa_mls",
+      "eventId": "347e24149335b30b21e64e3e81d3a23e",
+      "game": "San Jose Earthquakes @ Vancouver Whitecaps FC",
+      "homeTeam": "Vancouver Whitecaps FC",
+      "awayTeam": "San Jose Earthquakes",
+      "commenceTime": "2026-12-06T23:30:00Z",
+      "market": "totals",
+      "pick": "Over 1.5 Gòl",
+      "line": 1.5,
+      "odds": -728,
+      "bookmaker": "Pinnacle",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-03T14:35:51.637Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "soccer_usa_mls:347e24149335b30b21e64e3e81d3a23e:double_chance",
+      "type": "single",
+      "sport": "MLS",
+      "sportKey": "soccer_usa_mls",
+      "eventId": "347e24149335b30b21e64e3e81d3a23e",
+      "game": "San Jose Earthquakes @ Vancouver Whitecaps FC",
+      "homeTeam": "Vancouver Whitecaps FC",
+      "awayTeam": "San Jose Earthquakes",
+      "commenceTime": "2026-12-06T23:30:00Z",
+      "market": "double_chance",
+      "pick": "Doub Chans: Vancouver Whitecaps FC or Draw",
+      "line": "home_or_draw",
+      "odds": -840,
+      "bookmaker": "Pinnacle",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-03T14:35:51.637Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "soccer_usa_mls:95622484947c0af81949b13e0eef6326:totals",
+      "type": "single",
+      "sport": "MLS",
+      "sportKey": "soccer_usa_mls",
+      "eventId": "95622484947c0af81949b13e0eef6326",
+      "game": "St. Louis City SC @ FC Dallas",
+      "homeTeam": "FC Dallas",
+      "awayTeam": "St. Louis City SC",
+      "commenceTime": "2026-12-06T20:30:00Z",
+      "market": "totals",
+      "pick": "Over 1.5 Gòl",
+      "line": 1.5,
+      "odds": -522,
+      "bookmaker": "Pinnacle",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-03T14:35:51.637Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "soccer_usa_mls:95622484947c0af81949b13e0eef6326:double_chance",
+      "type": "single",
+      "sport": "MLS",
+      "sportKey": "soccer_usa_mls",
+      "eventId": "95622484947c0af81949b13e0eef6326",
+      "game": "St. Louis City SC @ FC Dallas",
+      "homeTeam": "FC Dallas",
+      "awayTeam": "St. Louis City SC",
+      "commenceTime": "2026-12-06T20:30:00Z",
+      "market": "double_chance",
+      "pick": "Doub Chans: FC Dallas or St. Louis City SC",
+      "line": "home_or_away",
+      "odds": -349,
+      "bookmaker": "Pinnacle",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-03T14:35:51.637Z",
+      "resolvedAt": null
     }
   ],
-  "extraMarketsLastRun": "2026-12-02T10:15:50Z"
+  "extraMarketsLastRun": "2026-12-03T14:35:50Z"
 }
