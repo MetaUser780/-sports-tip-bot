@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-05T02:17:17.147Z",
+  "updatedAt": "2026-12-05T12:58:47.996Z",
   "stats": {
-    "won": 165,
-    "lost": 91,
+    "won": 166,
+    "lost": 92,
     "push": 13,
-    "pending": 313,
-    "winRate": 64.5,
-    "totalTips": 582
+    "pending": 316,
+    "winRate": 64.3,
+    "totalTips": 587
   },
   "tips": [
     {
@@ -9799,10 +9799,10 @@
       "pick": "Philadelphia 76ers",
       "odds": -124,
       "bookmaker": "DraftKings",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.325Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T12:58:47.361Z"
     },
     {
       "id": "basketball_nba:efc7c7c4a8de1f77ebb8ecd5d7282038:h2h",
@@ -9818,10 +9818,10 @@
       "pick": "San Antonio Spurs",
       "odds": -310,
       "bookmaker": "DraftKings",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.325Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T12:58:47.361Z"
     },
     {
       "id": "basketball_nba:660e53501179ad96e6e960f9b259529e:h2h",
@@ -11403,7 +11403,102 @@
       "tier": "free",
       "createdAt": "2026-12-05T02:17:13.852Z",
       "resolvedAt": null
+    },
+    {
+      "id": "basketball_nba:98ce6561f79a35dda6053e2004aa78fc:h2h",
+      "type": "single",
+      "sport": "NBA",
+      "sportKey": "basketball_nba",
+      "eventId": "98ce6561f79a35dda6053e2004aa78fc",
+      "game": "Milwaukee Bucks @ Utah Jazz",
+      "homeTeam": "Utah Jazz",
+      "awayTeam": "Milwaukee Bucks",
+      "commenceTime": "2026-12-06T22:10:00Z",
+      "market": "h2h",
+      "pick": "Utah Jazz",
+      "odds": -158,
+      "bookmaker": "FanDuel",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-05T12:58:47.473Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "basketball_nba:a0f9e8fe2bf16915a30b5f5033b2a519:h2h",
+      "type": "single",
+      "sport": "NBA",
+      "sportKey": "basketball_nba",
+      "eventId": "a0f9e8fe2bf16915a30b5f5033b2a519",
+      "game": "Orlando Magic @ Cleveland Cavaliers",
+      "homeTeam": "Cleveland Cavaliers",
+      "awayTeam": "Orlando Magic",
+      "commenceTime": "2026-12-06T23:10:00Z",
+      "market": "h2h",
+      "pick": "Cleveland Cavaliers",
+      "odds": -130,
+      "bookmaker": "FanDuel",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-05T12:58:47.473Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "basketball_nba:882987ed4060bb57d0b0e2304d93d5fd:h2h",
+      "type": "single",
+      "sport": "NBA",
+      "sportKey": "basketball_nba",
+      "eventId": "882987ed4060bb57d0b0e2304d93d5fd",
+      "game": "Washington Wizards @ New York Knicks",
+      "homeTeam": "New York Knicks",
+      "awayTeam": "Washington Wizards",
+      "commenceTime": "2026-12-06T23:10:00Z",
+      "market": "h2h",
+      "pick": "New York Knicks",
+      "odds": -520,
+      "bookmaker": "FanDuel",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-05T12:58:47.473Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "basketball_nba:2f5dbee524f4b57f556d1f8f755f9fb5:h2h",
+      "type": "single",
+      "sport": "NBA",
+      "sportKey": "basketball_nba",
+      "eventId": "2f5dbee524f4b57f556d1f8f755f9fb5",
+      "game": "Los Angeles Clippers @ Minnesota Timberwolves",
+      "homeTeam": "Minnesota Timberwolves",
+      "awayTeam": "Los Angeles Clippers",
+      "commenceTime": "2026-12-07T00:10:00Z",
+      "market": "h2h",
+      "pick": "Minnesota Timberwolves",
+      "odds": -290,
+      "bookmaker": "FanDuel",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-05T12:58:47.473Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "basketball_nba:c7bd9abc529347daa96b4268f0fa8c77:h2h",
+      "type": "single",
+      "sport": "NBA",
+      "sportKey": "basketball_nba",
+      "eventId": "c7bd9abc529347daa96b4268f0fa8c77",
+      "game": "Sacramento Kings @ Denver Nuggets",
+      "homeTeam": "Denver Nuggets",
+      "awayTeam": "Sacramento Kings",
+      "commenceTime": "2026-12-07T02:10:00Z",
+      "market": "h2h",
+      "pick": "Denver Nuggets",
+      "odds": -770,
+      "bookmaker": "FanDuel",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-05T12:58:47.473Z",
+      "resolvedAt": null
     }
   ],
-  "extraMarketsLastRun": "2026-12-05T02:17:12Z"
+  "extraMarketsLastRun": "2026-12-05T12:58:47Z"
 }
