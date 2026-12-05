@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-04T18:46:21.306Z",
+  "updatedAt": "2026-12-05T02:17:17.147Z",
   "stats": {
     "won": 165,
     "lost": 91,
     "push": 13,
-    "pending": 311,
+    "pending": 313,
     "winRate": 64.5,
-    "totalTips": 580
+    "totalTips": 582
   },
   "tips": [
     {
@@ -11365,7 +11365,45 @@
       "tier": "free",
       "createdAt": "2026-12-04T08:52:30.220Z",
       "resolvedAt": null
+    },
+    {
+      "id": "basketball_nba:028e5ee425462599c489905e1781f155:h2h",
+      "type": "single",
+      "sport": "NBA",
+      "sportKey": "basketball_nba",
+      "eventId": "028e5ee425462599c489905e1781f155",
+      "game": "Phoenix Suns @ Houston Rockets",
+      "homeTeam": "Houston Rockets",
+      "awayTeam": "Phoenix Suns",
+      "commenceTime": "2026-12-06T20:40:00Z",
+      "market": "h2h",
+      "pick": "Houston Rockets",
+      "odds": -400,
+      "bookmaker": "FanDuel",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-05T02:17:13.852Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "basketball_nba:4e4abcf8e47129e452d8e536f709a7bb:h2h",
+      "type": "single",
+      "sport": "NBA",
+      "sportKey": "basketball_nba",
+      "eventId": "4e4abcf8e47129e452d8e536f709a7bb",
+      "game": "Los Angeles Lakers @ Oklahoma City Thunder",
+      "homeTeam": "Oklahoma City Thunder",
+      "awayTeam": "Los Angeles Lakers",
+      "commenceTime": "2026-12-07T00:10:00Z",
+      "market": "h2h",
+      "pick": "Los Angeles Lakers",
+      "odds": -136,
+      "bookmaker": "FanDuel",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-05T02:17:13.852Z",
+      "resolvedAt": null
     }
   ],
-  "extraMarketsLastRun": "2026-12-04T18:46:18Z"
+  "extraMarketsLastRun": "2026-12-05T02:17:12Z"
 }
