@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-05T12:58:47.996Z",
+  "updatedAt": "2026-12-05T21:44:13.779Z",
   "stats": {
-    "won": 166,
-    "lost": 92,
-    "push": 13,
-    "pending": 316,
-    "winRate": 64.3,
+    "won": 176,
+    "lost": 97,
+    "push": 16,
+    "pending": 298,
+    "winRate": 64.5,
     "totalTips": 587
   },
   "tips": [
@@ -9457,10 +9457,10 @@
       "pick": "Liverpool",
       "odds": 110,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.251Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T21:44:12.689Z"
     },
     {
       "id": "soccer_epl:c1b32a69a95876364c09e6c6fbae8a18:h2h",
@@ -9476,10 +9476,10 @@
       "pick": "Aston Villa",
       "odds": -167,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "PUSH",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.251Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T21:44:12.689Z"
     },
     {
       "id": "soccer_epl:88d35821624d281c227d9e8d6aa4e2b8:h2h",
@@ -9495,10 +9495,10 @@
       "pick": "Bournemouth",
       "odds": -270,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.251Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T21:44:12.689Z"
     },
     {
       "id": "soccer_epl:fead8c029f933d58e55e0bd36236e87e:h2h",
@@ -9514,10 +9514,10 @@
       "pick": "Manchester United",
       "odds": -216,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.251Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T21:44:12.689Z"
     },
     {
       "id": "soccer_epl:d9b748c2294aa4a1c25edef3545c3dc1:h2h",
@@ -9533,10 +9533,10 @@
       "pick": "Leeds United",
       "odds": -204,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.251Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T21:44:12.689Z"
     },
     {
       "id": "soccer_epl:dfaf905afe62b3d0dbfe1757da362f21:h2h",
@@ -9552,10 +9552,10 @@
       "pick": "Brighton and Hove Albion",
       "odds": 141,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "PUSH",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.251Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T21:44:12.689Z"
     },
     {
       "id": "soccer_epl:0914c4bf6d6a0d17ddd946b34b4e8912:h2h",
@@ -9935,10 +9935,10 @@
       "line": 2,
       "odds": -396,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "PUSH",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.889Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T21:44:12.689Z"
     },
     {
       "id": "soccer_epl:88d35821624d281c227d9e8d6aa4e2b8:double_chance",
@@ -9955,10 +9955,10 @@
       "line": "home_or_draw",
       "odds": -991,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.889Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T21:44:12.689Z"
     },
     {
       "id": "soccer_epl:fead8c029f933d58e55e0bd36236e87e:totals",
@@ -9975,10 +9975,10 @@
       "line": 2.25,
       "odds": -309,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.889Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T21:44:12.689Z"
     },
     {
       "id": "soccer_epl:fead8c029f933d58e55e0bd36236e87e:double_chance",
@@ -9995,10 +9995,10 @@
       "line": "home_or_draw",
       "odds": -706,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.889Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T21:44:12.689Z"
     },
     {
       "id": "soccer_epl:d9b748c2294aa4a1c25edef3545c3dc1:totals",
@@ -10015,10 +10015,10 @@
       "line": 1.75,
       "odds": -382,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.889Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T21:44:12.689Z"
     },
     {
       "id": "soccer_epl:d9b748c2294aa4a1c25edef3545c3dc1:double_chance",
@@ -10035,10 +10035,10 @@
       "line": "home_or_draw",
       "odds": -718,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.889Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T21:44:12.689Z"
     },
     {
       "id": "soccer_epl:836ad618789e171f7357649ce8e62b49:totals",
@@ -10095,10 +10095,10 @@
       "line": 2,
       "odds": -407,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.889Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T21:44:12.689Z"
     },
     {
       "id": "soccer_epl:c1b32a69a95876364c09e6c6fbae8a18:double_chance",
@@ -10115,10 +10115,10 @@
       "line": "home_or_draw",
       "odds": -527,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.889Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T21:44:12.690Z"
     },
     {
       "id": "soccer_epl:10abd18165c999264777913e42c9f96c:totals",
@@ -11181,10 +11181,10 @@
       "line": 2,
       "odds": -480,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-04T08:52:29.883Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T21:44:12.690Z"
     },
     {
       "id": "soccer_epl:04d179c8e39e54b01cb2a4477a92b5f5:double_chance",
@@ -11201,10 +11201,10 @@
       "line": "home_or_away",
       "odds": -351,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-04T08:52:29.883Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T21:44:12.690Z"
     },
     {
       "id": "soccer_epl:b8725d38e30dcd0b3f19e689a65387d9:totals",
@@ -11261,10 +11261,10 @@
       "line": 1.5,
       "odds": -352,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-04T08:52:29.883Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T21:44:12.690Z"
     },
     {
       "id": "soccer_epl:dfaf905afe62b3d0dbfe1757da362f21:double_chance",
@@ -11281,10 +11281,10 @@
       "line": "home_or_away",
       "odds": -296,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-04T08:52:29.883Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-05T21:44:12.690Z"
     },
     {
       "id": "soccer_usa_mls:27758f2fbeb9ab2951a5af9572fa4047:totals",
@@ -11500,5 +11500,5 @@
       "resolvedAt": null
     }
   ],
-  "extraMarketsLastRun": "2026-12-05T12:58:47Z"
+  "extraMarketsLastRun": "2026-12-05T21:44:12Z"
 }
