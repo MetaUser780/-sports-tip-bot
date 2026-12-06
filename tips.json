@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-05T21:44:13.779Z",
+  "updatedAt": "2026-12-06T02:59:34.098Z",
   "stats": {
-    "won": 176,
-    "lost": 97,
-    "push": 16,
-    "pending": 298,
-    "winRate": 64.5,
-    "totalTips": 587
+    "won": 179,
+    "lost": 98,
+    "push": 18,
+    "pending": 293,
+    "winRate": 64.6,
+    "totalTips": 588
   },
   "tips": [
     {
@@ -9571,10 +9571,10 @@
       "pick": "Manchester City",
       "odds": -108,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "PUSH",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.251Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T02:59:33.216Z"
     },
     {
       "id": "soccer_usa_mls:4e268555616b85f94cede3ec3c3f855c:h2h",
@@ -10255,10 +10255,10 @@
       "line": 2,
       "odds": -457,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "PUSH",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.890Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T02:59:33.216Z"
     },
     {
       "id": "soccer_epl:0914c4bf6d6a0d17ddd946b34b4e8912:double_chance",
@@ -10275,10 +10275,10 @@
       "line": "home_or_away",
       "odds": -381,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-01T10:25:40.890Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T02:59:33.216Z"
     },
     {
       "id": "soccer_usa_mls:4e268555616b85f94cede3ec3c3f855c:totals",
@@ -10887,10 +10887,10 @@
       "pick": "New England Revolution",
       "odds": 135,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-03T14:35:50.954Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T02:59:33.216Z"
     },
     {
       "id": "soccer_usa_mls:95622484947c0af81949b13e0eef6326:h2h",
@@ -11341,10 +11341,10 @@
       "line": 1.5,
       "odds": -512,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-04T08:52:30.220Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T02:59:33.216Z"
     },
     {
       "id": "soccer_usa_mls:2ab570f5cffd0f72dfec0d95be772513:double_chance",
@@ -11361,10 +11361,10 @@
       "line": "home_or_away",
       "odds": -313,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-04T08:52:30.220Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T02:59:33.216Z"
     },
     {
       "id": "basketball_nba:028e5ee425462599c489905e1781f155:h2h",
@@ -11498,7 +11498,26 @@
       "tier": "free",
       "createdAt": "2026-12-05T12:58:47.473Z",
       "resolvedAt": null
+    },
+    {
+      "id": "americanfootball_nfl:01548e41e7ba5318bb25c9bc2a32f73d:h2h",
+      "type": "single",
+      "sport": "NFL",
+      "sportKey": "americanfootball_nfl",
+      "eventId": "01548e41e7ba5318bb25c9bc2a32f73d",
+      "game": "Minnesota Vikings @ New England Patriots",
+      "homeTeam": "New England Patriots",
+      "awayTeam": "Minnesota Vikings",
+      "commenceTime": "2026-12-11T01:15:00Z",
+      "market": "h2h",
+      "pick": "Minnesota Vikings",
+      "odds": -271,
+      "bookmaker": "DraftKings",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2026-12-06T02:59:33.537Z",
+      "resolvedAt": null
     }
   ],
-  "extraMarketsLastRun": "2026-12-05T21:44:12Z"
+  "extraMarketsLastRun": "2026-12-06T02:59:32Z"
 }
