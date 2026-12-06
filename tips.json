@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-06T12:55:35.678Z",
+  "updatedAt": "2026-12-06T21:38:24.009Z",
   "stats": {
-    "won": 180,
-    "lost": 99,
-    "push": 18,
-    "pending": 293,
+    "won": 191,
+    "lost": 105,
+    "push": 20,
+    "pending": 274,
     "winRate": 64.5,
     "totalTips": 590
   },
@@ -10374,10 +10374,10 @@
       "pick": "Everton",
       "odds": 131,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "PUSH",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.337Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T21:38:23.718Z"
     },
     {
       "id": "soccer_epl:e6ead961d2200d2a81bb31c2e3e4b09b:h2h",
@@ -10393,10 +10393,10 @@
       "pick": "Newcastle United",
       "odds": -128,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.337Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T21:38:23.718Z"
     },
     {
       "id": "soccer_epl:cd691e8b28d5b604d02299341205b52c:h2h",
@@ -10412,10 +10412,10 @@
       "pick": "Arsenal",
       "odds": 105,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "PUSH",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.337Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T21:38:23.718Z"
     },
     {
       "id": "soccer_usa_mls:27758f2fbeb9ab2951a5af9572fa4047:h2h",
@@ -10431,10 +10431,10 @@
       "pick": "Charlotte FC",
       "odds": 103,
       "bookmaker": "Bovada",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.374Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T21:38:23.718Z"
     },
     {
       "id": "basketball_nba:553f927b33101f213f02080af0b0aa8f:h2h",
@@ -10659,10 +10659,10 @@
       "pick": "Detroit Lions",
       "odds": -259,
       "bookmaker": "DraftKings",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.495Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T21:38:23.718Z"
     },
     {
       "id": "americanfootball_nfl:0236f9aa68d65ea03bd1ca025b749c20:h2h",
@@ -10678,10 +10678,10 @@
       "pick": "Chicago Bears",
       "odds": -184,
       "bookmaker": "DraftKings",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.495Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T21:38:23.718Z"
     },
     {
       "id": "americanfootball_nfl:b447fab53534af892f98a74eae26c1c6:h2h",
@@ -10697,10 +10697,10 @@
       "pick": "Cincinnati Bengals",
       "odds": -307,
       "bookmaker": "DraftKings",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.495Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T21:38:23.718Z"
     },
     {
       "id": "americanfootball_nfl:1ccb61b811b7aae4270df22a67e6459f:h2h",
@@ -10716,10 +10716,10 @@
       "pick": "Green Bay Packers",
       "odds": -304,
       "bookmaker": "DraftKings",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.495Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T21:38:23.718Z"
     },
     {
       "id": "americanfootball_nfl:f8a92363386bd337975650879086cca6:h2h",
@@ -10735,10 +10735,10 @@
       "pick": "Tampa Bay Buccaneers",
       "odds": -365,
       "bookmaker": "DraftKings",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.495Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T21:38:23.718Z"
     },
     {
       "id": "americanfootball_nfl:a5495c3360b3bb13da76ba23a675c9ef:h2h",
@@ -10754,10 +10754,10 @@
       "pick": "San Francisco 49ers",
       "odds": -287,
       "bookmaker": "DraftKings",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.495Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T21:38:23.718Z"
     },
     {
       "id": "americanfootball_nfl:ae3429e95ee704c7fd001cade20072d0:h2h",
@@ -10773,10 +10773,10 @@
       "pick": "Washington Commanders",
       "odds": -222,
       "bookmaker": "DraftKings",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.495Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T21:38:23.718Z"
     },
     {
       "id": "americanfootball_nfl:f4897f48a5351881280f7598bd826408:h2h",
@@ -11021,10 +11021,10 @@
       "line": 1.5,
       "odds": -362,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-03T14:35:51.466Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T21:38:23.718Z"
     },
     {
       "id": "soccer_epl:e6ead961d2200d2a81bb31c2e3e4b09b:double_chance",
@@ -11041,10 +11041,10 @@
       "line": "home_or_draw",
       "odds": -475,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-03T14:35:51.466Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T21:38:23.718Z"
     },
     {
       "id": "soccer_usa_mls:347e24149335b30b21e64e3e81d3a23e:totals",
@@ -11141,10 +11141,10 @@
       "line": 1.5,
       "odds": -352,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-04T08:52:29.883Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T21:38:23.718Z"
     },
     {
       "id": "soccer_epl:cd691e8b28d5b604d02299341205b52c:double_chance",
@@ -11161,10 +11161,10 @@
       "line": "away_or_draw",
       "odds": -379,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-04T08:52:29.883Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T21:38:23.718Z"
     },
     {
       "id": "soccer_epl:04d179c8e39e54b01cb2a4477a92b5f5:totals",
@@ -11221,10 +11221,10 @@
       "line": 1.5,
       "odds": -322,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-04T08:52:29.883Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T21:38:23.718Z"
     },
     {
       "id": "soccer_epl:b8725d38e30dcd0b3f19e689a65387d9:double_chance",
@@ -11241,10 +11241,10 @@
       "line": "home_or_away",
       "odds": -296,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-04T08:52:29.883Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T21:38:23.718Z"
     },
     {
       "id": "soccer_epl:dfaf905afe62b3d0dbfe1757da362f21:totals",
@@ -11301,10 +11301,10 @@
       "line": 1.5,
       "odds": -881,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-04T08:52:30.220Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T21:38:23.718Z"
     },
     {
       "id": "soccer_usa_mls:27758f2fbeb9ab2951a5af9572fa4047:double_chance",
@@ -11321,10 +11321,10 @@
       "line": "home_or_away",
       "odds": -373,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-04T08:52:30.220Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-06T21:38:23.718Z"
     },
     {
       "id": "soccer_usa_mls:2ab570f5cffd0f72dfec0d95be772513:totals",
@@ -11557,5 +11557,5 @@
       "resolvedAt": null
     }
   ],
-  "extraMarketsLastRun": "2026-12-06T12:55:32Z"
+  "extraMarketsLastRun": "2026-12-06T21:38:23Z"
 }
