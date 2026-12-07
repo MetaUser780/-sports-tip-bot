@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T03:01:30.990Z",
+  "updatedAt": "2026-12-07T14:45:17.051Z",
   "stats": {
-    "won": 202,
-    "lost": 110,
+    "won": 203,
+    "lost": 111,
     "push": 20,
-    "pending": 262,
-    "winRate": 64.7,
+    "pending": 260,
+    "winRate": 64.6,
     "totalTips": 594
   },
   "tips": [
@@ -10868,10 +10868,10 @@
       "pick": "Houston Texans",
       "odds": -136,
       "bookmaker": "DraftKings",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2026-12-02T10:15:51.495Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-07T14:45:15.791Z"
     },
     {
       "id": "soccer_usa_mls:2ab570f5cffd0f72dfec0d95be772513:h2h",
@@ -11494,10 +11494,10 @@
       "pick": "Denver Nuggets",
       "odds": -770,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2026-12-05T12:58:47.473Z",
-      "resolvedAt": null
+      "resolvedAt": "2026-12-07T14:45:15.791Z"
     },
     {
       "id": "americanfootball_nfl:01548e41e7ba5318bb25c9bc2a32f73d:h2h",
@@ -11633,5 +11633,5 @@
       "resolvedAt": null
     }
   ],
-  "extraMarketsLastRun": "2026-12-07T03:01:30Z"
+  "extraMarketsLastRun": "2026-12-07T14:45:14Z"
 }
