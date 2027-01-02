@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-02T05:04:32.132Z",
+  "updatedAt": "2027-01-02T13:08:27.931Z",
   "stats": {
     "won": 217,
     "lost": 114,
     "push": 20,
-    "pending": 349,
+    "pending": 350,
     "winRate": 65.6,
-    "totalTips": 700
+    "totalTips": 701
   },
   "tips": [
     {
@@ -13689,7 +13689,26 @@
       "tier": "free",
       "createdAt": "2027-01-02T05:04:29.036Z",
       "resolvedAt": null
+    },
+    {
+      "id": "basketball_nba:ed918300f9d1e14479a4abc1524783f5:h2h",
+      "type": "single",
+      "sport": "NBA",
+      "sportKey": "basketball_nba",
+      "eventId": "ed918300f9d1e14479a4abc1524783f5",
+      "game": "Boston Celtics @ Portland Trail Blazers",
+      "homeTeam": "Portland Trail Blazers",
+      "awayTeam": "Boston Celtics",
+      "commenceTime": "2027-01-03T03:10:00Z",
+      "market": "h2h",
+      "pick": "Boston Celtics",
+      "odds": -124,
+      "bookmaker": "DraftKings",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2027-01-02T13:08:26.639Z",
+      "resolvedAt": null
     }
   ],
-  "extraMarketsLastRun": "2027-01-02T05:04:27Z"
+  "extraMarketsLastRun": "2027-01-02T13:08:25Z"
 }
