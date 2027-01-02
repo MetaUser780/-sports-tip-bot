@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-02T13:08:27.931Z",
+  "updatedAt": "2027-01-02T19:14:20.161Z",
   "stats": {
-    "won": 217,
-    "lost": 114,
-    "push": 20,
-    "pending": 350,
-    "winRate": 65.6,
-    "totalTips": 701
+    "won": 228,
+    "lost": 116,
+    "push": 21,
+    "pending": 342,
+    "winRate": 66.3,
+    "totalTips": 707
   },
   "tips": [
     {
@@ -12274,10 +12274,10 @@
       "pick": "Brighton and Hove Albion",
       "odds": -124,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2027-01-01T01:13:18.383Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T19:14:18.929Z"
     },
     {
       "id": "soccer_epl:b8a1f873d3951ef7d81eac51e422e5e3:h2h",
@@ -12293,10 +12293,10 @@
       "pick": "Arsenal",
       "odds": -649,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2027-01-01T01:13:18.383Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T19:14:18.929Z"
     },
     {
       "id": "soccer_epl:65fb374c9824e5fc73c075002d5bf2d9:h2h",
@@ -12312,10 +12312,10 @@
       "pick": "Brentford",
       "odds": -175,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "PUSH",
       "tier": "free",
       "createdAt": "2027-01-01T01:13:18.383Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T19:14:18.929Z"
     },
     {
       "id": "soccer_epl:0adfaae378e6b3c226a470a9b771409e:h2h",
@@ -12331,10 +12331,10 @@
       "pick": "Liverpool",
       "odds": -450,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2027-01-01T01:13:18.384Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T19:14:18.929Z"
     },
     {
       "id": "soccer_epl:cada5c8a52a62c6c13d3afe23ca1b4c5:h2h",
@@ -12350,10 +12350,10 @@
       "pick": "Nottingham Forest",
       "odds": -113,
       "bookmaker": "MyBookie.ag",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2027-01-01T01:13:18.384Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T19:14:18.929Z"
     },
     {
       "id": "soccer_epl:ffc65ae8ead9100f9beb4b2f1733b70f:h2h",
@@ -12369,10 +12369,10 @@
       "pick": "Sunderland",
       "odds": 100,
       "bookmaker": "BetMGM",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2027-01-01T01:13:18.384Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T19:14:18.929Z"
     },
     {
       "id": "soccer_epl:abc1f8407d11fdad443f46c5e26ae3ed:h2h",
@@ -12902,10 +12902,10 @@
       "line": 2.25,
       "odds": -341,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2027-01-01T01:13:18.954Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T19:14:18.929Z"
     },
     {
       "id": "soccer_epl:b8a1f873d3951ef7d81eac51e422e5e3:double_chance",
@@ -12922,10 +12922,10 @@
       "line": "home_or_draw",
       "odds": -2279,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2027-01-01T01:13:18.954Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T19:14:18.929Z"
     },
     {
       "id": "soccer_epl:0adfaae378e6b3c226a470a9b771409e:totals",
@@ -12942,10 +12942,10 @@
       "line": 2.5,
       "odds": -297,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2027-01-01T01:13:18.954Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T19:14:18.929Z"
     },
     {
       "id": "soccer_epl:0adfaae378e6b3c226a470a9b771409e:double_chance",
@@ -12962,10 +12962,10 @@
       "line": "home_or_draw",
       "odds": -1408,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2027-01-01T01:13:18.954Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T19:14:18.929Z"
     },
     {
       "id": "soccer_epl:c2b760b9a197194db1ae104034a63e8f:totals",
@@ -13258,10 +13258,10 @@
       "line": 2,
       "odds": -408,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2027-01-01T09:23:01.413Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T19:14:18.929Z"
     },
     {
       "id": "soccer_epl:65fb374c9824e5fc73c075002d5bf2d9:double_chance",
@@ -13278,10 +13278,10 @@
       "line": "home_or_draw",
       "odds": -536,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2027-01-01T09:23:01.413Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T19:14:18.929Z"
     },
     {
       "id": "soccer_epl:33c6284a1177c7cbc60698777868259e:totals",
@@ -13378,10 +13378,10 @@
       "line": 2,
       "odds": -428,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2027-01-01T09:23:01.413Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T19:14:18.929Z"
     },
     {
       "id": "soccer_epl:463e4b62d1ce56e5db8c960ad4543782:double_chance",
@@ -13398,10 +13398,10 @@
       "line": "home_or_draw",
       "odds": -382,
       "bookmaker": "Pinnacle",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2027-01-01T09:23:01.413Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T19:14:18.929Z"
     },
     {
       "id": "soccer_epl:30d689f0caf857d602baf1e665ce1163:h2h",
@@ -13708,7 +13708,127 @@
       "tier": "free",
       "createdAt": "2027-01-02T13:08:26.639Z",
       "resolvedAt": null
+    },
+    {
+      "id": "soccer_epl:5ea1a696daf105b2a55068a330054ce8:totals",
+      "type": "single",
+      "sport": "EPL",
+      "sportKey": "soccer_epl",
+      "eventId": "5ea1a696daf105b2a55068a330054ce8",
+      "game": "Tottenham Hotspur @ Fulham",
+      "homeTeam": "Fulham",
+      "awayTeam": "Tottenham Hotspur",
+      "commenceTime": "2027-01-06T19:30:00Z",
+      "market": "totals",
+      "pick": "Over 1.5 Gòl",
+      "line": 1.5,
+      "odds": -455,
+      "bookmaker": "LeoVegas (SE)",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2027-01-02T19:14:20.065Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "soccer_epl:5ea1a696daf105b2a55068a330054ce8:double_chance",
+      "type": "single",
+      "sport": "EPL",
+      "sportKey": "soccer_epl",
+      "eventId": "5ea1a696daf105b2a55068a330054ce8",
+      "game": "Tottenham Hotspur @ Fulham",
+      "homeTeam": "Fulham",
+      "awayTeam": "Tottenham Hotspur",
+      "commenceTime": "2027-01-06T19:30:00Z",
+      "market": "double_chance",
+      "pick": "Doub Chans: Tottenham Hotspur or Draw",
+      "line": "away_or_draw",
+      "odds": -345,
+      "bookmaker": "Codere (IT)",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2027-01-02T19:14:20.065Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "soccer_epl:288275191e73a3da4fd9b53a3f0275d8:totals",
+      "type": "single",
+      "sport": "EPL",
+      "sportKey": "soccer_epl",
+      "eventId": "288275191e73a3da4fd9b53a3f0275d8",
+      "game": "Aston Villa @ Everton",
+      "homeTeam": "Everton",
+      "awayTeam": "Aston Villa",
+      "commenceTime": "2027-01-05T19:30:00Z",
+      "market": "totals",
+      "pick": "Over 1.5 Gòl",
+      "line": 1.5,
+      "odds": -445,
+      "bookmaker": "Pinnacle",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2027-01-02T19:14:20.065Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "soccer_epl:288275191e73a3da4fd9b53a3f0275d8:double_chance",
+      "type": "single",
+      "sport": "EPL",
+      "sportKey": "soccer_epl",
+      "eventId": "288275191e73a3da4fd9b53a3f0275d8",
+      "game": "Aston Villa @ Everton",
+      "homeTeam": "Everton",
+      "awayTeam": "Aston Villa",
+      "commenceTime": "2027-01-05T19:30:00Z",
+      "market": "double_chance",
+      "pick": "Doub Chans: Aston Villa or Everton",
+      "line": "home_or_away",
+      "odds": -332,
+      "bookmaker": "Pinnacle",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2027-01-02T19:14:20.065Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "soccer_epl:81ef702a63079e4c43f7d5946bc4efb7:totals",
+      "type": "single",
+      "sport": "EPL",
+      "sportKey": "soccer_epl",
+      "eventId": "81ef702a63079e4c43f7d5946bc4efb7",
+      "game": "Manchester City @ Leeds United",
+      "homeTeam": "Leeds United",
+      "awayTeam": "Manchester City",
+      "commenceTime": "2027-01-06T20:15:00Z",
+      "market": "totals",
+      "pick": "Over 1.5 Gòl",
+      "line": 1.5,
+      "odds": -526,
+      "bookmaker": "LeoVegas (SE)",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2027-01-02T19:14:20.065Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "soccer_epl:81ef702a63079e4c43f7d5946bc4efb7:double_chance",
+      "type": "single",
+      "sport": "EPL",
+      "sportKey": "soccer_epl",
+      "eventId": "81ef702a63079e4c43f7d5946bc4efb7",
+      "game": "Manchester City @ Leeds United",
+      "homeTeam": "Leeds United",
+      "awayTeam": "Manchester City",
+      "commenceTime": "2027-01-06T20:15:00Z",
+      "market": "double_chance",
+      "pick": "Doub Chans: Leeds United or Manchester City",
+      "line": "home_or_away",
+      "odds": -345,
+      "bookmaker": "Codere (IT)",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2027-01-02T19:14:20.065Z",
+      "resolvedAt": null
     }
   ],
-  "extraMarketsLastRun": "2027-01-02T13:08:25Z"
+  "extraMarketsLastRun": "2027-01-02T19:14:18Z"
 }
