@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-01T23:26:19.369Z",
+  "updatedAt": "2027-01-02T05:04:32.132Z",
   "stats": {
-    "won": 212,
-    "lost": 113,
+    "won": 217,
+    "lost": 114,
     "push": 20,
-    "pending": 347,
-    "winRate": 65.2,
-    "totalTips": 692
+    "pending": 349,
+    "winRate": 65.6,
+    "totalTips": 700
   },
   "tips": [
     {
@@ -12559,10 +12559,10 @@
       "pick": "Houston Rockets",
       "odds": -1100,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "LOST",
       "tier": "free",
       "createdAt": "2027-01-01T01:13:18.457Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T05:04:28.339Z"
     },
     {
       "id": "basketball_nba:1ab2241c43e97bc22420e000a1521e9e:h2h",
@@ -12578,10 +12578,10 @@
       "pick": "Boston Celtics",
       "odds": -270,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2027-01-01T01:13:18.457Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T05:04:28.339Z"
     },
     {
       "id": "americanfootball_nfl:be268ce293cf4fad1c0c867a3ca4c257:h2h",
@@ -13181,10 +13181,10 @@
       "pick": "San Antonio Spurs",
       "odds": -820,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2027-01-01T09:22:58.936Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T05:04:28.339Z"
     },
     {
       "id": "basketball_nba:fd7f1e2627194d4c3aac56e52b2313f2:h2h",
@@ -13200,10 +13200,10 @@
       "pick": "Detroit Pistons",
       "odds": -260,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2027-01-01T09:22:58.936Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T05:04:28.339Z"
     },
     {
       "id": "basketball_nba:4bf3ad85e25b0ca7e0a5a6931312fc6c:h2h",
@@ -13219,10 +13219,10 @@
       "pick": "Toronto Raptors",
       "odds": -350,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2027-01-01T09:22:58.936Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T05:04:28.339Z"
     },
     {
       "id": "basketball_nba:8e77ce35933c6111ecd32e5cfd7bf93f:h2h",
@@ -13238,10 +13238,10 @@
       "pick": "Philadelphia 76ers",
       "odds": -620,
       "bookmaker": "FanDuel",
-      "status": "PENDING",
+      "status": "WON",
       "tier": "free",
       "createdAt": "2027-01-01T09:22:58.936Z",
-      "resolvedAt": null
+      "resolvedAt": "2027-01-02T05:04:28.339Z"
     },
     {
       "id": "soccer_epl:65fb374c9824e5fc73c075002d5bf2d9:totals",
@@ -13537,7 +13537,159 @@
       "tier": "free",
       "createdAt": "2027-01-01T23:26:19.162Z",
       "resolvedAt": null
+    },
+    {
+      "id": "basketball_nba:52c3d3c0342683f1f7798a376a252ea6:h2h",
+      "type": "single",
+      "sport": "NBA",
+      "sportKey": "basketball_nba",
+      "eventId": "52c3d3c0342683f1f7798a376a252ea6",
+      "game": "Cleveland Cavaliers @ Charlotte Hornets",
+      "homeTeam": "Charlotte Hornets",
+      "awayTeam": "Cleveland Cavaliers",
+      "commenceTime": "2027-01-02T18:10:00Z",
+      "market": "h2h",
+      "pick": "Cleveland Cavaliers",
+      "odds": -142,
+      "bookmaker": "FanDuel",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2027-01-02T05:04:29.036Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "basketball_nba:8d6588822c9860e0e6caa1e7dc4f0d7f:h2h",
+      "type": "single",
+      "sport": "NBA",
+      "sportKey": "basketball_nba",
+      "eventId": "8d6588822c9860e0e6caa1e7dc4f0d7f",
+      "game": "New York Knicks @ Denver Nuggets",
+      "homeTeam": "Denver Nuggets",
+      "awayTeam": "New York Knicks",
+      "commenceTime": "2027-01-02T22:10:00Z",
+      "market": "h2h",
+      "pick": "Denver Nuggets",
+      "odds": -198,
+      "bookmaker": "FanDuel",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2027-01-02T05:04:29.036Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "basketball_nba:96a3741b1258a8a7e316ccab01eeb271:h2h",
+      "type": "single",
+      "sport": "NBA",
+      "sportKey": "basketball_nba",
+      "eventId": "96a3741b1258a8a7e316ccab01eeb271",
+      "game": "Miami Heat @ New Orleans Pelicans",
+      "homeTeam": "New Orleans Pelicans",
+      "awayTeam": "Miami Heat",
+      "commenceTime": "2027-01-03T00:10:00Z",
+      "market": "h2h",
+      "pick": "Miami Heat",
+      "odds": -235,
+      "bookmaker": "FanDuel",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2027-01-02T05:04:29.036Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "basketball_nba:024295dee1d8fc6528906b7700f1d87a:h2h",
+      "type": "single",
+      "sport": "NBA",
+      "sportKey": "basketball_nba",
+      "eventId": "024295dee1d8fc6528906b7700f1d87a",
+      "game": "Dallas Mavericks @ Atlanta Hawks",
+      "homeTeam": "Atlanta Hawks",
+      "awayTeam": "Dallas Mavericks",
+      "commenceTime": "2027-01-03T00:40:00Z",
+      "market": "h2h",
+      "pick": "Atlanta Hawks",
+      "odds": -225,
+      "bookmaker": "FanDuel",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2027-01-02T05:04:29.036Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "basketball_nba:9d23a2619260a71988e5161681c994de:h2h",
+      "type": "single",
+      "sport": "NBA",
+      "sportKey": "basketball_nba",
+      "eventId": "9d23a2619260a71988e5161681c994de",
+      "game": "Los Angeles Lakers @ Chicago Bulls",
+      "homeTeam": "Chicago Bulls",
+      "awayTeam": "Los Angeles Lakers",
+      "commenceTime": "2027-01-03T01:10:00Z",
+      "market": "h2h",
+      "pick": "Los Angeles Lakers",
+      "odds": -275,
+      "bookmaker": "FanDuel",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2027-01-02T05:04:29.036Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "basketball_nba:1e7f8e612c3e7710a92ac41b14e3b051:h2h",
+      "type": "single",
+      "sport": "NBA",
+      "sportKey": "basketball_nba",
+      "eventId": "1e7f8e612c3e7710a92ac41b14e3b051",
+      "game": "Utah Jazz @ Oklahoma City Thunder",
+      "homeTeam": "Oklahoma City Thunder",
+      "awayTeam": "Utah Jazz",
+      "commenceTime": "2027-01-03T01:10:00Z",
+      "market": "h2h",
+      "pick": "Oklahoma City Thunder",
+      "odds": -590,
+      "bookmaker": "FanDuel",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2027-01-02T05:04:29.036Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "basketball_nba:9ccc2fa4f4cd5aa99a38b73643b55eea:h2h",
+      "type": "single",
+      "sport": "NBA",
+      "sportKey": "basketball_nba",
+      "eventId": "9ccc2fa4f4cd5aa99a38b73643b55eea",
+      "game": "Brooklyn Nets @ Golden State Warriors",
+      "homeTeam": "Golden State Warriors",
+      "awayTeam": "Brooklyn Nets",
+      "commenceTime": "2027-01-03T01:40:00Z",
+      "market": "h2h",
+      "pick": "Golden State Warriors",
+      "odds": -335,
+      "bookmaker": "FanDuel",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2027-01-02T05:04:29.036Z",
+      "resolvedAt": null
+    },
+    {
+      "id": "basketball_nba:4689bc57e22f0b88c6634d587940099d:h2h",
+      "type": "single",
+      "sport": "NBA",
+      "sportKey": "basketball_nba",
+      "eventId": "4689bc57e22f0b88c6634d587940099d",
+      "game": "Sacramento Kings @ Phoenix Suns",
+      "homeTeam": "Phoenix Suns",
+      "awayTeam": "Sacramento Kings",
+      "commenceTime": "2027-01-03T02:10:00Z",
+      "market": "h2h",
+      "pick": "Phoenix Suns",
+      "odds": -720,
+      "bookmaker": "FanDuel",
+      "status": "PENDING",
+      "tier": "free",
+      "createdAt": "2027-01-02T05:04:29.036Z",
+      "resolvedAt": null
     }
   ],
-  "extraMarketsLastRun": "2027-01-01T23:26:15Z"
+  "extraMarketsLastRun": "2027-01-02T05:04:27Z"
 }
